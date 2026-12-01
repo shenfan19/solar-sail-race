@@ -2,6 +2,10 @@
 
 The same entries, in each interface language, are shown in the game under About.
 
+## Unreleased
+
+- New page icon: two orbits around the sun, set as a tilted heart, with a square solar sail on one and an electric sail on the other. `favicon-light.svg` is the same icon on a light background, kept as a spare for light pages and print.
+
 ## 0.4.3 · 2026-11-26
 
 - A click on the dimmed area round any window closes it; for the results it opens the view of the flight.

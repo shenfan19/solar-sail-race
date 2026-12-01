@@ -99,6 +99,10 @@ Deep links: `index.html#level=earth-polar`, `#mode=race`, `#screen=settings`, `#
 
 `js/sim.js` uses only addition, subtraction, multiplication, division and square root, with the table sine and cosine of `js/trig.js`, so a replay gives the same result in every JavaScript engine.
 
+## Icon
+
+`favicon.svg` is the page icon, on the dark background of the game. `favicon-light.svg` is the same design on a light background, kept as a spare for light pages and print; the page does not use it.
+
 ## Citation
 
 Citation metadata is in `CITATION.cff`.
